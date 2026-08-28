@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="古咕咕的個人作品與數位創作檔案。" />
+  <title>GU GUGU — Digital maker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="nav wrap">
+    <a class="wordmark" href="#top" aria-label="首頁">LC<span>®</span></a>
+    <nav aria-label="主要導覽">
+      <a href="#about" data-i18n="navAbout">關於</a><a href="#work" data-i18n="navWork">事蹟</a><a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+    <div class="controls">
+      <button class="lang-switch" id="langSwitch" aria-label="Switch language">EN</button>
+      <button class="theme-switch" id="themeSwitch" aria-label="切換深淺色主題"><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow reveal" data-i18n="heroEyebrow">TAIPEI · TAIWAN · 25.074° N</p>
+        <h1 class="reveal" data-i18n-html="heroTitle">將好奇心，<br><em>做成訊號。</em></h1>
+        <p class="hero-intro reveal" data-i18n="heroIntro">嗨，我是古咕咕——一位在城市與螢幕之間，收集細節的數位創作者。</p>
+        <div class="hero-actions reveal"><a class="button button-primary" href="#work" data-i18n="heroButton">探索軌跡 <i>↘</i></a><a class="text-link" href="#contact" data-i18n="heroLink">一起做些有趣的事</a></div>
+      </div>
+      <div class="hero-art reveal" aria-label="古咕咕的抽象肖像">
+        <div class="orb orb-a"></div><div class="orb orb-b"></div><div class="orb orb-c"></div>
+        <div class="portrait-card"><div class="portrait-photo"></div><span class="status"><b></b> AVAILABLE FOR IDEAS</span><span class="player-tag">25 · TENNIS PLAYER</span></div>
+        <span class="orbit-text">MAKE · NOTICE · MAKE · NOTICE · </span><span class="hero-index">01 / 04</span>
+      </div>
+      <svg class="hero-bird-illustration" viewBox="0 0 260 210" aria-hidden="true"><path class="bird-wing" d="M123 90C63 2 21 39 13 76c56 2 84 43 103 82Z"/><path class="bird-body" d="M113 77c45-30 104-12 119 42 11 39-10 73-53 79-50 7-94-39-66-121Z"/><path class="bird-belly" d="M132 113c31-18 69-4 79 31 6 24-10 42-35 46-32 4-61-25-44-77Z"/><path class="bird-beak" d="m225 112 29 13-27 13Z"/><circle cx="191" cy="111" r="6"/><path class="bird-leg" d="m166 189-6 17m6-17 14 14m20-13-2 16m2-16 13 10"/></svg>
+      <svg class="doodle doodle-bird" viewBox="0 0 180 100" aria-hidden="true"><path d="M5 66C31 27 57 27 89 65 119 27 146 27 175 66"/><circle cx="89" cy="65" r="4"/></svg>
+      <p class="scroll-cue"><span></span><span data-i18n="scroll">向下捲動</span></p>
+    </section>
+
+    <section class="manifesto">
+      <p class="marquee" aria-hidden="true">DESIGNING LITTLE WONDERS · DESIGNING LITTLE WONDERS · DESIGNING LITTLE WONDERS · </p>
+      <div class="wrap manifesto-content"><p class="eyebrow" data-i18n="aboutKicker">01 — 關於我</p><h2 data-i18n-html="aboutTitle">我相信，好的創意不是<br>大聲，而是<em>精準。</em></h2><p data-i18n="aboutBody">白天，我把複雜問題整理成簡單體驗；晚上，我拍照、做歌單，或騎著單車探索沒有目的地的街道。對我來說，靈感是一種日常練習。</p></div>
+      <svg class="doodle doodle-fish" viewBox="0 0 220 140" aria-hidden="true"><path d="M24 70c25-36 86-44 123 0-37 44-98 36-123 0Z"/><path d="m147 70 47-37v74Z"/><circle cx="58" cy="59" r="5"/><path d="M76 87c10 7 20 7 30 0"/></svg>
+    </section>
+
+    <section class="about wrap" id="about">
+      <div class="section-heading"><p class="eyebrow" data-i18n="factsKicker">02 — 快速認識</p><h2 data-i18n="factsTitle">一些關於澄的<br>小小資料點。</h2></div>
+      <div class="facts-grid">
+        <article class="fact fact-large"><span>✦</span><strong data-count="132">0</strong><p data-i18n="fact1">杯手沖咖啡／今年</p></article>
+        <article class="fact"><span>⌁</span><strong>INFJ</strong><p data-i18n="fact2">比起派對，更愛長談</p></article>
+        <article class="fact photo-fact"><div></div><p data-i18n="fact3">底片相機永遠在包裡</p></article>
+        <article class="fact pet-fact"><span class="cat-mark">◕ᴥ◕</span><strong>MISO</strong><p>收養的橘貓，監督每一次創作</p><i class="paw paw-a">●</i><i class="paw paw-b">●</i></article>
+      </div>
+      <div class="about-gallery" aria-label="古咕咕的日常影像紀錄">
+        <figure class="gallery-shot gallery-tall"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="拿著相機微笑的男性創作者"><figcaption>WALKING WITH A CAMERA · 2025</figcaption></figure>
+        <figure class="gallery-shot gallery-cat"><img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="一隻凝視鏡頭的橘貓"><figcaption>MISO, THE STUDIO BOSS</figcaption></figure>
+        <figure class="gallery-shot gallery-wide"><img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="夜晚城市街道與霓虹燈"><figcaption>COLLECTING LIGHTS AFTER 9PM</figcaption></figure>
+      </div>
+      <div class="bird-sticker owl" aria-hidden="true">🦉</div>
+      <svg class="doodle doodle-plant" viewBox="0 0 150 220" aria-hidden="true"><path d="M75 214V73M75 140C22 133 13 77 25 44c38 7 57 41 50 96M75 176c50-9 55-60 38-92-38 14-49 48-38 92"/><path d="M41 214h68"/></svg>
+    </section>
+
+    <section class="work wrap" id="work">
+      <div class="section-heading"><p class="eyebrow" data-i18n="workKicker">03 — 事蹟與實驗</p><h2 data-i18n="workTitle">把想像，<br>留下一點證據。</h2></div>
+      <div class="work-list">
+        <article class="work-item"><div class="work-number">00</div><div><p class="work-meta">2026 · KINDNESS</p><h3>尾巴電台 · Tail Radio</h3><p>為街角收容所製作聲音明信片；每一次播放，都會化成一份飼料捐贈。</p></div><div class="work-art animal-art"><span>🐈</span><i>♥</i><b>🐕</b></div><a href="#contact" aria-label="查看尾巴電台">↗</a></article>
+        <article class="work-item"><div class="work-number">01</div><div><p class="work-meta">2025 · COMMUNITY</p><h3 data-i18n="work1Title">午夜聲音地圖</h3><p data-i18n="work1Body">召集 43 位陌生人錄下城市裡的一分鐘，做成一張會呼吸的聲音地圖。</p></div><div class="work-art sound-art"><i></i><i></i><i></i><i></i><i></i></div><a href="#contact" aria-label="查看午夜聲音地圖">↗</a></article>
+        <article class="work-item"><div class="work-number">02</div><div><p class="work-meta">2024 · EDITORIAL</p><h3 data-i18n="work2Title">慢慢來雜誌</h3><p data-i18n="work2Body">一份關於台北慢生活的獨立刊物，首刷 800 本在兩週內售罄。</p></div><div class="work-art magazine-art"><span>slow<br>down.</span></div><a href="#contact" aria-label="查看慢慢來雜誌">↗</a></article>
+        <article class="work-item"><div class="work-number">03</div><div><p class="work-meta">2023 · PRODUCT</p><h3 data-i18n="work3Title">餘溫提醒器</h3><p data-i18n="work3Body">一個讓你記得傳訊息給重要之人的小工具，已被 12,000 個人收藏。</p></div><div class="work-art heat-art"><b></b><b></b><b></b></div><a href="#contact" aria-label="查看餘溫提醒器">↗</a></article>
+      </div>
+    </section>
+
+    <section class="quote-section"><div class="wrap"><span class="quote-mark">“</span><blockquote data-i18n="quote">還沒想好要做什麼，<br>那就先去<em>感受。</em></blockquote><p>— GU GUGU, 2025</p></div></section>
+
+    <section class="contact wrap" id="contact"><div><p class="eyebrow" data-i18n="contactKicker">04 — 聯絡我</p><h2 data-i18n-html="contactTitle">下一個好點子，<br><em>從一封信開始。</em></h2></div><div class="contact-side"><a class="email" href="mailto:hello@lincheng.studio">hello@lincheng.studio <span>↗</span></a><div class="socials"><a href="#top">Instagram <i>↗</i></a><a href="#top">LinkedIn <i>↗</i></a><a href="#top">Are.na <i>↗</i></a><a href="#top">Spotify <i>↗</i></a></div><p data-i18n="contactNote">目前在台北，接受有意思的合作、咖啡與散步邀請。</p></div></section>
+  </main>
+  <footer class="wrap"><span>© 2025 GU GUGU</span><span data-i18n="footer">以好奇心在台北製作</span><a href="#top">BACK TO TOP ↑</a></footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script><script src="script.js"></script>
+</body>
+</html>
